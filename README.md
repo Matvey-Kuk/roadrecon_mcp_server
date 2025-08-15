@@ -1,4 +1,5 @@
 # ROADrecon MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/atomicchonk/roadrecon_mcp_server)](https://archestra.ai/mcp-catalog/atomicchonk__roadrecon_mcp_server)
 
 This MCP (Model Context Protocol) server provides AI assistants like Claude with access to your ROADRecon Azure AD data for security analysis.
 
